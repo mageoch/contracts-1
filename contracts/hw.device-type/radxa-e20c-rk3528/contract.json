@@ -1,0 +1,35 @@
+{
+  "slug": "radxa-e20c-rk3528",
+  "version": "1",
+  "type": "hw.device-type",
+  "aliases": ["radxa-e20c"],
+  "name": "Radxa E20C",
+  "assets": {
+    "logo": {
+      "url": "./radxa-e20c-rk3528.svg",
+      "name": "logo"
+    }
+  },
+  "data": {
+    "arch": "aarch64",
+    "hdmi": false,
+    "led": true,
+    "connectivity": {
+      "bluetooth": false,
+      "wifi": false
+    },
+    "storage": {
+      "internal": true
+    },
+    "media": {
+      "defaultBoot": "internal",
+      "altBoot": ["sdcard"]
+    },
+    "is_private": false
+  },
+  "partials": {
+    "bootDeviceExternal": ["Connect power to the {{name}}"],
+    "flashIndicator": ["LED stops flashing"],
+    "bootDevice": ["Remove and re-connect power to the {{name}}"]
+  }
+}
